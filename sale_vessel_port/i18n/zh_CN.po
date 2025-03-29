@@ -1,0 +1,155 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+# 	* sale_vessel_port
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0-20241220\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-03-29 14:56+0000\n"
+"PO-Revision-Date: 2025-03-29 14:56+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: \n"
+
+#. module: sale_vessel_port
+#: model_terms:ir.ui.view,arch_db:sale_vessel_port.report_delivery_document
+msgid "<strong>Harbor/Dock/Vessel</strong>"
+msgstr "<strong>港口/码头/船只</strong>"
+
+#. module: sale_vessel_port
+#: model:ir.model.fields,field_description:sale_vessel_port.field_dock_dock__code
+#: model:ir.model.fields,field_description:sale_vessel_port.field_harbor_harbor__code
+#: model:ir.model.fields,field_description:sale_vessel_port.field_vessel_vessel__code
+msgid "Code"
+msgstr "代码"
+
+#. module: sale_vessel_port
+#: model:ir.model.fields,field_description:sale_vessel_port.field_harbor_harbor__country_id
+msgid "Country"
+msgstr "国家/地区"
+
+#. module: sale_vessel_port
+#: model:ir.model.fields,field_description:sale_vessel_port.field_dock_dock__create_uid
+#: model:ir.model.fields,field_description:sale_vessel_port.field_harbor_harbor__create_uid
+#: model:ir.model.fields,field_description:sale_vessel_port.field_vessel_vessel__create_uid
+msgid "Created by"
+msgstr ""
+
+#. module: sale_vessel_port
+#: model:ir.model.fields,field_description:sale_vessel_port.field_dock_dock__create_date
+#: model:ir.model.fields,field_description:sale_vessel_port.field_harbor_harbor__create_date
+#: model:ir.model.fields,field_description:sale_vessel_port.field_vessel_vessel__create_date
+msgid "Created on"
+msgstr ""
+
+#. module: sale_vessel_port
+#: model:ir.model.fields,field_description:sale_vessel_port.field_dock_dock__display_name
+#: model:ir.model.fields,field_description:sale_vessel_port.field_harbor_harbor__display_name
+#: model:ir.model.fields,field_description:sale_vessel_port.field_vessel_vessel__display_name
+msgid "Display Name"
+msgstr ""
+
+#. module: sale_vessel_port
+#: model:ir.model,name:sale_vessel_port.model_dock_dock
+#: model:ir.model.fields,field_description:sale_vessel_port.field_sale_order__dock_id
+#: model:ir.model.fields,field_description:sale_vessel_port.field_stock_picking__dock_id
+msgid "Dock"
+msgstr "码头"
+
+#. module: sale_vessel_port
+#: model:ir.actions.act_window,name:sale_vessel_port.action_dock_list
+#: model:ir.ui.menu,name:sale_vessel_port.menu_dock
+msgid "Dock List"
+msgstr "码头列表"
+
+#. module: sale_vessel_port
+#: model:ir.model,name:sale_vessel_port.model_harbor_harbor
+#: model:ir.model.fields,field_description:sale_vessel_port.field_dock_dock__harbor_id
+#: model:ir.model.fields,field_description:sale_vessel_port.field_sale_order__harbor_id
+#: model:ir.model.fields,field_description:sale_vessel_port.field_stock_picking__harbor_id
+msgid "Harbor"
+msgstr "港口"
+
+#. module: sale_vessel_port
+#: model:ir.actions.act_window,name:sale_vessel_port.action_harbor_list
+#: model:ir.ui.menu,name:sale_vessel_port.menu_harbor
+msgid "Harbor List"
+msgstr "港口列表"
+
+#. module: sale_vessel_port
+#: model:ir.model.constraint,message:sale_vessel_port.constraint_harbor_harbor_unique_code
+msgid "Harbor code must be unique."
+msgstr "港口代码必须唯一。"
+
+#. module: sale_vessel_port
+#: model:ir.model.constraint,message:sale_vessel_port.constraint_harbor_harbor_unique_name
+msgid "Harbor name must be unique."
+msgstr "港口名称必须唯一"
+
+#. module: sale_vessel_port
+#: model_terms:ir.ui.view,arch_db:sale_vessel_port.view_stock_picking_vessel_port_form
+msgid "Harbor/Dock/Vessel"
+msgstr "港口/码头/船只"
+
+#. module: sale_vessel_port
+#: model:ir.model.fields,field_description:sale_vessel_port.field_dock_dock__id
+#: model:ir.model.fields,field_description:sale_vessel_port.field_harbor_harbor__id
+#: model:ir.model.fields,field_description:sale_vessel_port.field_vessel_vessel__id
+msgid "ID"
+msgstr ""
+
+#. module: sale_vessel_port
+#: model:ir.model.fields,field_description:sale_vessel_port.field_dock_dock__write_uid
+#: model:ir.model.fields,field_description:sale_vessel_port.field_harbor_harbor__write_uid
+#: model:ir.model.fields,field_description:sale_vessel_port.field_vessel_vessel__write_uid
+msgid "Last Updated by"
+msgstr ""
+
+#. module: sale_vessel_port
+#: model:ir.model.fields,field_description:sale_vessel_port.field_dock_dock__write_date
+#: model:ir.model.fields,field_description:sale_vessel_port.field_harbor_harbor__write_date
+#: model:ir.model.fields,field_description:sale_vessel_port.field_vessel_vessel__write_date
+msgid "Last Updated on"
+msgstr ""
+
+#. module: sale_vessel_port
+#: model:ir.model.fields,field_description:sale_vessel_port.field_dock_dock__name
+#: model:ir.model.fields,field_description:sale_vessel_port.field_harbor_harbor__name
+#: model:ir.model.fields,field_description:sale_vessel_port.field_vessel_vessel__name
+msgid "Name"
+msgstr "名称"
+
+#. module: sale_vessel_port
+#: model:ir.model.fields,field_description:sale_vessel_port.field_vessel_vessel__partner_id
+msgid "Owner"
+msgstr "船主"
+
+#. module: sale_vessel_port
+#: model:ir.model,name:sale_vessel_port.model_sale_order
+msgid "Sales Order"
+msgstr "销售订单"
+
+#. module: sale_vessel_port
+#: model:ir.model,name:sale_vessel_port.model_stock_picking
+msgid "Transfer"
+msgstr "调拨"
+
+#. module: sale_vessel_port
+#: model:ir.model,name:sale_vessel_port.model_vessel_vessel
+#: model:ir.model.fields,field_description:sale_vessel_port.field_sale_order__vessel_id
+#: model:ir.model.fields,field_description:sale_vessel_port.field_stock_picking__vessel_id
+msgid "Vessel"
+msgstr "船只"
+
+#. module: sale_vessel_port
+#: model:ir.actions.act_window,name:sale_vessel_port.action_vessel_list
+#: model:ir.ui.menu,name:sale_vessel_port.menu_vessel
+#: model_terms:ir.ui.view,arch_db:sale_vessel_port.view_list_dock
+#: model_terms:ir.ui.view,arch_db:sale_vessel_port.view_list_harbor
+#: model_terms:ir.ui.view,arch_db:sale_vessel_port.view_list_vessel
+msgid "Vessel List"
+msgstr "船只列表"

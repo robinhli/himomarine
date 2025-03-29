@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <template id="report_delivery_document" inherit_id="stock.report_delivery_document">
+        <xpath expr="//div[@t-out='o.move_ids[0].partner_id or o.partner_id']" position="after">
+            <strong>Harbor/Dock/Vessel</strong>
+                <span t-field="o.harbor_id.name"/> /
+                <span t-field="o.dock_id.name"/> /
+                <span t-field="o.vessel_id.name"/>
+        </xpath>
+    </template>
+</odoo>

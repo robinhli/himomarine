@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<odoo>
+    <record id="view_list_harbor" model="ir.ui.view">
+        <field name="name">harbor.list</field>
+        <field name="model">harbor.harbor</field>
+        <field name="arch" type="xml">
+            <list string="Vessel List">
+                <field name="name"/>
+                <field name="code"/>
+                <field name="country_id"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_harbor_list" model="ir.actions.act_window">
+        <field name="name">Harbor List</field>
+        <field name="res_model">harbor.harbor</field>
+        <field name="view_mode">list</field>
+    </record>
+
+    <menuitem id="menu_harbor" parent="sale.menu_sale_config" sequence="85" action="action_harbor_list"/>
+
+</odoo>
