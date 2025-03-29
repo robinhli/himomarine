@@ -6,12 +6,9 @@ from odoo import api, fields, models
 class SaleOrder(models.Model):
     _inherit = "sale.order"
 
-    harbor_id = fields.Many2one("harbor.harbor", string="Harbor", readonly=True,
-                                states={'draft': [('readonly', False)], 'sent': [('readonly', False)]})
-    dock_id = fields.Many2one("dock.dock", string="Dock", domain="[('harbor_id', '=', harbor_id)]", readonly=True,
-                              states={'draft': [('readonly', False)], 'sent': [('readonly', False)]})
-    vessel_id = fields.Many2one("vessel.vessel", string="Vessel", domain="[('partner_id', '=', partner_id)]",
-                                readonly=True, states={'draft': [('readonly', False)], 'sent': [('readonly', False)]})
+    harbor_id = fields.Many2one("harbor.harbor", string="Harbor")
+    dock_id = fields.Many2one("dock.dock", string="Dock", domain="[('harbor_id', '=', harbor_id)]")
+    vessel_id = fields.Many2one("vessel.vessel", string="Vessel", domain="[('partner_id', '=', partner_id)]")
 
     @api.onchange("harbor_id", "dock_id", "vessel_id")
     def _onchange_harbor_dock_vessel(self):

@@ -6,9 +6,9 @@
         <field name="inherit_id" ref="sale.view_order_form" />
         <field name="arch" type="xml">
             <xpath expr="//field[@name='partner_shipping_id']" position="after" >
-                <field name="harbor_id" />
-                <field name="dock_id" context="{'default_harbor_id': harbor_id}"/>
-                <field name="vessel_id" context="{'default_partner_id': partner_id}"/>
+                <field name="harbor_id" readonly="state in ['cancel', 'sale']"/>
+                <field name="dock_id" context="{'default_harbor_id': harbor_id}" readonly="state in ['cancel', 'sale']"/>
+                <field name="vessel_id" context="{'default_partner_id': partner_id}" readonly="state in ['cancel', 'sale']"/>
             </xpath>
         </field>
     </record>
