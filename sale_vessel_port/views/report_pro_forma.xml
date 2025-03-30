@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<odoo>
+    <template id="report_sale_order_proforma_document" inherit_id="sale.report_saleorder_document">
+        <xpath expr="//t[@t-set='address']" position="before">
+            <t t-if="doc.harbor_id">
+                <strong>Harbor/Dock/Vessel</strong>
+                    <span t-field="doc.harbor_id.name"/> /
+                    <span t-field="doc.dock_id.name"/> /
+                    <span t-field="doc.vessel_id.name"/>
+            </t>
+        </xpath>
+    </template>
+</odoo>

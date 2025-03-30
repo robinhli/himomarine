@@ -14,6 +14,7 @@
         "views/vessel_views.xml",
         "views/stock_picking_views.xml",
         "views/report_deliveryslip.xml",
+        "views/report_pro_forma.xml",
         "data/harbor.harbor.csv",
     ],
     "depends": ["sale_stock"],
