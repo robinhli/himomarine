@@ -1,0 +1,58 @@
+<?xml version="1.0" ?>
+<odoo>
+    <!--  Make Procurement with security access right -->
+    <record id="purchase_partial_confirm_view_form" model="ir.ui.view">
+        <field name="name">purchase.partial.confirm.form</field>
+        <field name="model">purchase.partial.confirm</field>
+        <field name="arch" type="xml">
+            <form string="Purchase Order">
+                <p class="oe_gray">
+                </p>
+                <group name="items" string="Items">
+                    <group>
+                        <field name="order_id" readonly="1"/>
+                        <field name="purchase_line_ids" invisible="1"/>
+                    </group>
+                    <group>
+                        <field name="partner_id" options="{'no_create': True}"/>
+                    </group>
+                </group>
+                <notebook>
+                    <page string="Purchase Order Line">
+                        <field name="line_plines">
+                            <list editable="bottom">
+                                <field name="order_id" readonly="1"/>
+                                <field name="product_id" readonly="1"/>
+                                <field name="product_qty" readonly="1"/>
+                                <field name="product_uom" readonly="1"/>
+                                <field name="product_uom_category_id" invisible="1"/>
+                            </list>
+                        </field>
+                    </page>
+                </notebook>
+                <footer>
+                    <button
+                        string="Execute"
+                        name="make_purchase_order"
+                        type="object"
+                        class="btn-primary"
+                    />
+                    <button string="Cancel" class="btn-default" special="cancel" />
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="purchase.purchase_history_tree" model="ir.ui.view">
+        <field name="priority">100</field>
+    </record>
+
+    <record id="purchase_order_partial_confirm_action" model="ir.actions.act_window">
+        <field name="name">Purchase Order Partial Confirm</field>
+        <field name="res_model">purchase.partial.confirm</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+        <!--<field name="binding_model_id" ref="mrp_multi_level.model_mrp_inventory" />-->
+    </record>
+
+</odoo>

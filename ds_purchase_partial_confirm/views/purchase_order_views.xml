@@ -1,0 +1,28 @@
+<?xml version="1.0" ?>
+<odoo>
+
+    <record id="purchase_order_form_partial_confirm" model="ir.ui.view">
+        <field name="name">purchase.order.partial_confirm.form</field>
+        <field name="model">purchase.order</field>
+        <field name="inherit_id" ref="purchase.purchase_order_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//button[@name='action_rfq_send']" position="after">
+                <button name="%(purchase_order_partial_confirm_action)d" string="Partial Confirm" type="action" invisible="state!='draft'" context="{'default_order_id': id}"/>
+            </xpath>
+        </field>
+    </record>
+
+    <menuitem action="purchase_order_partial_confirm_action" id="menu_purchase_partial_confirm_form_action" parent="purchase.menu_procurement_management" sequence="10"/>
+
+<!--    <record model="ir.actions.server" id="ds_purchase_partial_confirm.purchase_merge_action_server">-->
+<!--      <field name="name">Merge Purchase Order</field>-->
+<!--      <field name="model_id" ref="model_purchase_order"/>-->
+<!--      <field name="binding_model_id" ref="model_purchase_order"/>-->
+<!--      <field name="binding_view_types">list</field>-->
+<!--      <field name="state">code</field>-->
+<!--      <field name="code">-->
+<!--        action = records._merge_order()-->
+<!--      </field>-->
+<!--    </record>-->
+
+</odoo>
