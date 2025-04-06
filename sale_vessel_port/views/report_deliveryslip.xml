@@ -2,10 +2,12 @@
 <odoo>
     <template id="report_delivery_document" inherit_id="stock.report_delivery_document">
         <xpath expr="//div[@t-out='o.move_ids[0].partner_id or o.partner_id']" position="after">
-            <strong>Harbor/Dock/Vessel</strong>
+            <strong>Harbor/Dock/Vessel:</strong>
+            <t t-if="o.harbor_id or o.dock_id or o.vessel_id">
                 <span t-field="o.harbor_id.name"/> /
                 <span t-field="o.dock_id.name"/> /
                 <span t-field="o.vessel_id.name"/>
+            </t>
         </xpath>
     </template>
 </odoo>

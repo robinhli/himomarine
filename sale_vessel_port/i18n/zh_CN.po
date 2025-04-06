@@ -17,8 +17,8 @@ msgstr ""
 
 #. module: sale_vessel_port
 #: model_terms:ir.ui.view,arch_db:sale_vessel_port.report_delivery_document
-msgid "<strong>Harbor/Dock/Vessel</strong>"
-msgstr "<strong>港口/码头/船只</strong>"
+msgid "<strong>Harbor/Dock/Vessel:</strong>"
+msgstr "<strong>港口/码头/船只：</strong>"
 
 #. module: sale_vessel_port
 #: model:ir.model.fields,field_description:sale_vessel_port.field_dock_dock__code

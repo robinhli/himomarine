@@ -8,7 +8,7 @@
             <xpath expr="//field[@name='use_create_lots']" position="after" >
                 <field name="sale_id" invisible="1"/>
                 <label for="harbor_id" string="Harbor/Dock/Vessel" invisible="not sale_id"/>
-                <div class="o_row" invisible="not sale_id">
+                <div class="o_row" invisible="not sale_id or not harbor_id">
                     <field name="harbor_id" /> /
                     <field name="dock_id"/> /
                     <field name="vessel_id"/>

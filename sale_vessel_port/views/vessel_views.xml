@@ -15,7 +15,7 @@
     <record id="action_vessel_list" model="ir.actions.act_window">
         <field name="name">Vessel List</field>
         <field name="res_model">vessel.vessel</field>
-        <field name="view_mode">list</field>
+        <field name="view_mode">list,form</field>
     </record>
 
     <menuitem id="menu_vessel" parent="sale.menu_sale_config" sequence="95" action="action_vessel_list"/>

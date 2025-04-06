@@ -1,9 +1,9 @@
 "id","name","model_id:id","group_id:id","perm_read","perm_write","perm_create","perm_unlink"
 "access_dock_salesman_config","dock salesman config","model_dock_dock","sales_team.group_sale_salesman",1,0,1,0
-"access_dock_salemanager_config","dock sale manager config","model_dock_dock","sales_team.group_sale_manager",1,1,1,0
+"access_dock_salemanager_config","dock sale manager config","model_dock_dock","sales_team.group_sale_manager",1,1,1,1
 
 "access_harbor_salesman_config","harbor salesman config","model_harbor_harbor","sales_team.group_sale_salesman",1,0,1,0
-"access_harbor_salemanager_config","harbor sale manager config","model_harbor_harbor","sales_team.group_sale_manager",1,1,1,0
+"access_harbor_salemanager_config","harbor sale manager config","model_harbor_harbor","sales_team.group_sale_manager",1,1,1,1
 
 "access_vessel_salesman_config","vessel salesman config","model_vessel_vessel","sales_team.group_sale_salesman",1,0,1,0
-"access_vessel_salemanager_config","vessel sale manager config","model_vessel_vessel","sales_team.group_sale_manager",1,1,1,0
+"access_vessel_salemanager_config","vessel sale manager config","model_vessel_vessel","sales_team.group_sale_manager",1,1,1,1

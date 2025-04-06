@@ -15,7 +15,7 @@
     <record id="action_dock_list" model="ir.actions.act_window">
         <field name="name">Dock List</field>
         <field name="res_model">dock.dock</field>
-        <field name="view_mode">list</field>
+        <field name="view_mode">list,form</field>
     </record>
 
     <menuitem id="menu_dock" parent="sale.menu_sale_config" sequence="90"

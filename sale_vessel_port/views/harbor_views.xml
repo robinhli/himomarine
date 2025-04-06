@@ -15,7 +15,7 @@
     <record id="action_harbor_list" model="ir.actions.act_window">
         <field name="name">Harbor List</field>
         <field name="res_model">harbor.harbor</field>
-        <field name="view_mode">list</field>
+        <field name="view_mode">list,form</field>
     </record>
 
     <menuitem id="menu_harbor" parent="sale.menu_sale_config" sequence="85" action="action_harbor_list"/>
