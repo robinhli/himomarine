@@ -11,6 +11,7 @@
     "website": "https://github.com/OCA/sale-workflow",
     "license": "AGPL-3",
     "data": [
+        "data/ir_config_parameter_data.xml",
         "views/sale_view.xml",
         "views/report_saleorder.xml",
         "views/account_move_view.xml",
