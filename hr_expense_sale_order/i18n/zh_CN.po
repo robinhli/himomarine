@@ -18,7 +18,7 @@ msgstr ""
 #. module: hr_expense_sale_order
 #: model:ir.model.fields,field_description:hr_expense_sale_order.field_hr_expense__sale_order_id_for_cost
 msgid "Cost TO"
-msgstr ""
+msgstr "费用归集到销售订单"
 
 #. module: hr_expense_sale_order
 #: model:ir.model,name:hr_expense_sale_order.model_hr_expense
