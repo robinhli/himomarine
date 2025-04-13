@@ -7,7 +7,8 @@
         <field name="inherit_id" ref="purchase.purchase_order_form"/>
         <field name="arch" type="xml">
             <xpath expr="//button[@name='action_rfq_send']" position="after">
-                <button name="%(purchase_order_partial_confirm_action)d" string="Partial Confirm" type="action" invisible="state!='draft'" context="{'default_order_id': id}"/>
+                <button name="%(purchase_order_partial_confirm_action)d" string="Partial Confirm" type="action"
+                        invisible="state!='draft' or num_lines &lt; 2" context="{'default_order_id': id}"/>
             </xpath>
         </field>
     </record>
