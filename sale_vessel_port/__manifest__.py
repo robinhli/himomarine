@@ -3,7 +3,7 @@
     "name": "Sale Order Vessel Port",
     "summary": "Add Vessel and Port to sales order.",
     "version": "18.0.1.0.0",
-    "author": "Robin LI",
+    "author": "opendott",
     "category": "Sales",
     "license": "AGPL-3",
     "data": [

@@ -9,7 +9,7 @@
         add a sale order field to hr expense.
     """,
 
-    'author': "Robin@opendott",
+    'author': "opendott",
 
     'category': 'Sales/Sales',
     'version': '18.0.0.1',
