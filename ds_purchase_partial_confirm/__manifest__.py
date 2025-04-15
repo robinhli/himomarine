@@ -29,5 +29,6 @@
         'security/ir.model.access.csv',
         'wizard/purchase_partial_confirm_views.xml',
         'views/purchase_order_views.xml',
+        'views/res_partner_views.xml',
     ],
 }

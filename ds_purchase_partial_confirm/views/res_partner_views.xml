@@ -1,0 +1,15 @@
+<?xml version="1.0" ?>
+<odoo>
+
+    <record id="res_partner_form_vat_string" model="ir.ui.view">
+        <field name="name">res_partner.vat_string.form</field>
+        <field name="model">res.partner</field>
+        <field name="inherit_id" ref="base.view_partner_form"/>
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='vat']" position="attributes">
+                <attribute name="string">Uniform Social Credit Code</attribute>
+            </xpath>
+        </field>
+    </record>
+
+</odoo>
