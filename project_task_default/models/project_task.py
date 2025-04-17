@@ -1,4 +1,3 @@
-
 from odoo import models, api
 
 
@@ -9,7 +8,7 @@ class ProjectTask(models.Model):
     def create(self, values):
         res = super(ProjectTask, self).create(values)
         for t in res:
-            t.description += """
+            t.description = """
 <p><br></p>
 
 <table class="table table-bordered o_table">
