@@ -12,4 +12,17 @@
             </xpath>
         </field>
     </record>
+
+    <record id="view_order_vessel_port_list" model="ir.ui.view">
+        <field name="name">sale.order.list</field>
+        <field name="model">sale.order</field>
+        <field name="inherit_id" ref="sale.sale_order_tree" />
+        <field name="arch" type="xml">
+            <xpath expr="//field[@name='user_id']" position="after" >
+                <field name="harbor_id" />
+                <field name="dock_id" />
+                <field name="vessel_id"/>
+            </xpath>
+        </field>
+    </record>
 </odoo>
